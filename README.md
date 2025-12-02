@@ -33,3 +33,7 @@ Retargeted the mocap animation in Unreal Engine, extracted per-frame bone data v
 
 ## Extras: RNN based approach
 - `extras/` folder contains the script to run the BI-LSTM Neural Network. Performance was bad so it wasn's selected as an alternative to the Kalman Filter, but the code is still included.
+
+<div align="center">
+  <img src="https://github.com/PietroFerrario/computer_vision_project_mocap/blob/main/Material/hello.jpg", width="200">
+</div>
