@@ -1,8 +1,6 @@
-# MocCap Project for Computer Vision course, University of Trento
+# MoCap Project for Computer Vision course, University of Trento
 
 This project loads, visualizes, and repairs mocap data, then retargets the animation in Unreal Engine and extracts the skeleton frame by frame.
-
-In the folder Code all the scripts for the project are stored 
 
 ## First Task
 Implemented loaders for CSV, C3D, and BVH mocap files.
@@ -34,4 +32,4 @@ Retargeted the mocap animation in Unreal Engine, extracted per-frame bone data v
 - `optitrack/` folder contains the class to read the .bvh file extension as suggested
 
 ## Extras: RNN based approach
-- `extras/` folder contains the script to run the BI-LSTM Neural Network. Performance were bad so it wasn's selected as an alternative to the Kalman Filter, but the code is still included in the folder.
+- `extras/` folder contains the script to run the BI-LSTM Neural Network. Performance was bad so it wasn's selected as an alternative to the Kalman Filter, but the code is still included.
