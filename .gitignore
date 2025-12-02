@@ -1,0 +1,5 @@
+__pycache__/
+bvh_reader/__pycache__/
+optitrack/__pycache__/
+FloderPath/
+sklearn-env/
